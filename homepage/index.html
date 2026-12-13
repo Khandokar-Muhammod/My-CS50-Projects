@@ -1,0 +1,134 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link href="styles.css" rel="stylesheet" />
+    <title>My Webpage</title>
+  </head>
+  <body>
+    <header>
+      <h1>Muhammod©.</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="now.html">Now</a></li>
+        </ul>
+      </nav>
+
+      <button onclick="runDarkness()">Darkness</button>
+    </header>
+    <main>
+      <section>
+        <div class="container col-xxl-8 px-4 py-5">
+          <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+            <div class="col-10 col-sm-8 col-lg-6">
+              <img
+                src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/613037547_856898007220350_6670151496955899266_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=A3JvNFyxyLMQ7kNvwFPg0pZ&_nc_oc=AdohBdBkbS2nqFgx68R8uf-lv9NRIxLR-H13LvKTh_tOcWgqfVQX9XlcMIwVn7yyHVQ&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=1SOjg-yVtagqAsLThvQ61A&_nc_ss=7a3a8&oh=00_Af1De-ZT-b_nuOhbYEzHfJORED1PreFU8BKBWtrLcVQMKg&oe=69DD3FD1"
+                class="d-block mx-lg-auto img-fluid circle-photo"
+                alt="Bootstrap Themes"
+                width="300"
+                height="300"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-lg-6">
+              <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+                Hi! I'm Khandokar Muhammod
+              </h1>
+              <p class="lead">
+                I am a recent HSC 2024 graduate with a deep-seated passion for
+                technology and problem-solving. My academic journey is fueled by
+                a love for Computer Science, and I’m currently preparing to dive
+                into the world of Computer Engineering. When I’m not at my desk,
+                you’ll likely find me exploring new landscapes through my camera
+                lens or immersed in the strategic worlds of Battle Royale and
+                simulation games. I’m a big fan of anime and find constant
+                inspiration in the creativity of music. I believe the best
+                engineering comes from a mix of technical logic and creative
+                curiosity.
+              </p>
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                <a href="./about.html">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-lg px-4 me-md-2"
+                    href="./about.html"
+                  >
+                    Read My Story →
+                  </button></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+          <div class="feature col">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#collection"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis">Python</h3>
+            <p>
+              Paragraph of text beneath the heading to explain the heading.
+              We'll add onto it with another sentence and probably just keep
+              going until we run out of words.
+            </p>
+          </div>
+          <div class="feature col">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#people-circle"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis">JavaScript</h3>
+            <p>
+              Paragraph of text beneath the heading to explain the heading.
+              We'll add onto it with another sentence and probably just keep
+              going until we run out of words.
+            </p>
+          </div>
+          <div class="feature col">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#toggles2"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis">Basic CyberSecurity</h3>
+            <p>
+              Paragraph of text beneath the heading to explain the heading.
+              We'll add onto it with another sentence and probably just keep
+              going until we run out of words.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>Copyright - Muhammod©. 2026</footer>
+    <script>
+      function runDarkness() {
+        var element = document.body;
+        element.classList.toggle("dark-mode");
+      }
+    </script>
+  </body>
+</html>

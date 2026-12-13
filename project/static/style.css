@@ -1,0 +1,140 @@
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styling with a dark background and modern font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #f0f0f0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Header styles */
+h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #00ffe7;
+    text-shadow: 0 0 10px rgba(0,255,231,0.7);
+}
+
+a {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #00ffe7;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+a:hover {
+    color: #ff6f61;
+}
+
+/* Form styles */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+input[type="number"],
+input[type="text"],
+input[type="date"] {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #333;
+    color: #fff;
+    flex: 1 1 150px;
+    font-size: 1em;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+input[type="number"]:focus,
+input[type="text"]:focus,
+input[type="date"]:focus {
+    background: #444;
+    box-shadow: 0 0 10px #00ffe7;
+}
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00ffe7, #00b4d8);
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+button:hover {
+    background: linear-gradient(135deg, #00b4d8, #00ffe7);
+    transform: scale(1.05);
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+thead {
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+th {
+    font-size: 1.1em;
+    color: #fff;
+}
+td {
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+tr:nth-child(even) {
+    background-color: rgba(255,255,255,0.02);
+}
+
+/* Canvas for chart styling */
+#myChart {
+    margin-top: 20px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    padding: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    width: auto; /* or a fixed size like 400px */
+    height: auto;
+
+}
+
+/* Responsive adjustments */
+@media(max-width: 768px) {
+    form {
+        flex-direction: column;
+    }
+    input[type="number"],
+    input[type="text"],
+    input[type="date"],
+    button {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+.section-title {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #00ffe7;
+    text-shadow: 0 0 10px rgba(0, 255, 231, 0.7);
+}
+
+
